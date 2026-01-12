@@ -1,0 +1,14 @@
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\bin\Debug\net10.0\AppendTextCommand.exe
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\bin\Debug\net10.0\AppendTextCommand.deps.json
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\bin\Debug\net10.0\AppendTextCommand.runtimeconfig.json
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\bin\Debug\net10.0\AppendTextCommand.dll
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\bin\Debug\net10.0\AppendTextCommand.pdb
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.AssemblyInfoInputs.cache
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.AssemblyInfo.cs
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.csproj.CoreCompileInputs.cache
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.dll
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\refint\AppendTextCommand.dll
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.pdb
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\AppendTextCommand.genruntimeconfig.cache
+C:\Users\7ooda\source\repos\FundamentalsWithC#\AppendTextCommand\obj\Debug\net10.0\ref\AppendTextCommand.dll
